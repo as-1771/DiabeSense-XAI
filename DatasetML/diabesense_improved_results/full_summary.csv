@@ -1,0 +1,5 @@
+Experiment,Train Acc (%),Test Acc (%),Precision (%),Recall (%),F1 (%),AUC (%),Specificity (%),MCC,Kappa,MAE,CV Acc (%),CV Std,CV F1 (%),CV AUC (%),Top Feature 1,Top Feature 2,Top Feature 3
+E1 UCI Sylhet,89.5,86.27,93.75,85.71,89.55,91.79,87.5,0.7026,0.6967,0.1373,87.0,8.72,90.06,94.05,polyuria,polydipsia,sudden_weight_loss
+E2 DiaBD Bangladesh,78.73,73.63,15.18,67.65,24.8,78.36,74.04,0.2261,0.1598,0.2637,72.27,1.28,26.33,81.05,glucose,age,systolic_bp
+E3 Diabetes Prediction,91.01,87.6,41.42,90.3,56.79,96.1,87.33,0.5596,0.5069,0.124,87.24,0.56,56.07,95.88,HbA1c,glucose,age
+E4 PIMA,80.88,74.68,63.16,66.67,64.86,83.81,79.0,0.4513,0.4509,0.2532,72.0,5.71,64.49,80.51,glucose_bmi,glucose_sq,glucose

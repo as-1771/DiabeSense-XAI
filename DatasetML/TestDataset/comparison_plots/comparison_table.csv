@@ -1,0 +1,5 @@
+Experiment,Train Acc,Test Acc,Precision,Recall,F1,AUC,Specificity,CV Acc
+E1 UCI Sylhet,100.0,98.44,96.67,100.0,98.31,100.0,97.14,98.44
+E2 DiaBD Bangladesh,100.0,97.17,98.44,96.24,97.33,99.63,98.25,98.02
+E3 Diabetes Prediction,100.0,98.54,98.42,98.75,98.58,99.88,98.32,98.67
+E4 PIMA,100.0,91.5,96.15,88.24,92.02,98.51,95.59,92.26
